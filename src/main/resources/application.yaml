@@ -1,3 +1,9 @@
 spring:
   application:
     name: todo
+
+rsa:
+  private-key=classpath:certs/private_key.pem
+  public-key=classpath:certs/public_key.pem
+
+
